@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.bg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.green {
+  color: #2dca73;
+}
+.red {
+  color: #ff0b37;
+}
+.yellow {
+  color: #ffb800;
+}
+.blue {
+  color: #0f81e0;
+}
